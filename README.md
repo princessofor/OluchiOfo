@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @princess Ofor
+- 👋 Hi, I’m @Princess Ofor
 - 👀 I’m interested in tech
 - 🌱 I’m currently learning low code dev as a Product designer
 - 💞️ I’m looking to collaborate on all IT topics
@@ -7,6 +7,6 @@
 - ⚡ Fun fact: I love Music
 
 <!---
-PrncessOfor/PrincessOfor is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PrincessOfor/PrincessOfor is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
